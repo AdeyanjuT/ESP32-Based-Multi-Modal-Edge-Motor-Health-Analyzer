@@ -1,7 +1,7 @@
 # ESP32-Based Multi-Modal Edge Motor Health Analyzer
 
 ## Introduction
-Electric motors—especially single-phase induction motors—power small factories, workshops, water-pumping systems, and commercial facilities. Without affordable monitoring tools, these motors are often run until they fail from overheating, abnormal vibration, or electrical overload, leading to costly downtime, damaged windings, and safety hazards.
+Electric motors especially single-phase induction motors power small factories, workshops, water-pumping systems, and commercial facilities. Without affordable monitoring tools, these motors are often run until they fail from overheating, abnormal vibration, or electrical overload, leading to costly downtime, damaged windings, and safety hazards.
 
 The **ESP32-Based Multi-Modal Edge Motor Health Analyzer** is a standalone, offline diagnostic device that detects early signs of motor stress directly at the source. Instead of relying on cloud servers or expensive industrial systems, it continuously monitors **current, vibration, and temperature** locally and provides instant alerts through an onboard display, status LEDs, and a buzzer.
 
